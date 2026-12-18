@@ -4,8 +4,8 @@ class Nsh < Formula
   desc "Native UI from TSX modules, with a CLI and prebuilt runtimes"
   homepage "https://nsh.dev"
   # A default URL lets unsupported architectures reach the requirements check.
-  url "https://github.com/longbridge/nsh/releases/download/v0.10.0/nsh-macos-arm64.tar.gz"
-  sha256 "023f7b2d5c6fa2cc8d4bfe7e65810424234bdd0b3eb4f2f7d0f4dfec96026301"
+  url "https://github.com/longbridge/nsh/releases/download/v0.10.1/nsh-macos-arm64.tar.gz"
+  sha256 "cc5d47a2b914517ccf87d1077562daf8c4f1849ae2bd5a885290642f1aa50678"
   license "Apache-2.0"
 
   on_macos do
@@ -16,8 +16,8 @@ class Nsh < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/longbridge/nsh/releases/download/v0.10.0/nsh-linux-x86_64.tar.gz"
-      sha256 "e3cf02629ba3efc781f76a60a29b7a85d89c5fba700dc868f346136f987e7f01"
+      url "https://github.com/longbridge/nsh/releases/download/v0.10.1/nsh-linux-x86_64.tar.gz"
+      sha256 "2db39dbf996459f477d34d7ab95e730ec4af1902965fd0b6cb9ea34bc1a18ed6"
     end
   end
 
